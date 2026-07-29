@@ -1,23 +1,48 @@
-# 📊 Tableau Dashboard: Student Onboarding Survey Analysis
+# 📊 Student Onboarding & Acquisition Analytics Dashboard
 
-This repository contains an **interactive Tableau dashboard** that visualizes key insights derived from a student onboarding survey. This dashboard is essential for understanding student behavior, acquisition effectiveness, and demographic trends.
+An executive-ready Tableau dashboard designed to analyze student acquisition channels, sign-up motivations, subject interests, and onboarding completion rates.
 
----
+![Dashboard Preview](path/to/your/dashboard-screenshot.png) <!-- Replace with your screenshot link or file path -->
 
-## 🎯 Key Dashboard Focus Areas
-
-The analysis presented in the dashboard focuses on four primary aspects of the student onboarding journey:
-
-* **Subscription Trends:** Visualization of **monthly student subscription volume** to identify seasonal patterns and growth rates.
-* **Acquisition Source Impact:** An analysis evaluating the effectiveness of different initial company awareness sources (**acquisition channels**) on subsequent student engagement and subscription rates.
-* **Geographic Distribution:** A map detailing the **locations of students** and concurrently displaying their associated **interest in specific study subjects**.
-* **Subscription Motivations:** Visual exploration of the **primary reasons** that drive students to subscribe to the website.
+🔗 **[View Live Interactive Dashboard on Tableau Public](YOUR_TABLEAU_PUBLIC_URL_HERE)**
 
 ---
 
-## 🛠️ How to View the Dashboard
+## 📌 Project Overview
+Understanding user acquisition and onboarding performance is critical for growth in EdTech/SaaS. This project analyzes onboarding survey data across a 6-month period (January – June) to evaluate:
+- Primary acquisition channels driving student growth.
+- Core motivations and learning goals of incoming students.
+- Top subjects of interest to guide content roadmap decisions.
+- Monthly registration trends alongside onboarding completion percentages.
 
-1.  **Download:** Clone this repository to your local machine.
-2.  **Open:** Locate the Tableau workbook file (`.twb` or `.twbx`) in the main project folder.
-3.  **Software:** Open the file using **Tableau Desktop** (or Tableau Reader, if applicable).
+---
 
+## 🔑 Key Insights
+- **Top Acquisition Source:** YouTube leads as the primary driver of student acquisition, outperforming other organic and paid channels.
+- **Primary Goal:** A significant majority of students sign up with the primary goal of becoming data scientists or transitioning into the field.
+- **High Completion Rate:** Maintained a consistent **96%+ overall onboarding completion rate** across the 6-month tracking window.
+
+---
+
+## 🎨 Design & Data Visualization Best Practices
+- **Cohesive Color Palette:** Utilized a clean, monochromatic slate-blue palette to reduce cognitive load and present an executive-ready look.
+- **Direct Labeling:** Applied direct numerical end-labels on horizontal bar charts to minimize visual clutter from redundant X-axes.
+- **Dual-Axis Formatting:** Highlighted month-over-month completion percentages using a contrasting orange line against user registration bars for instant scannability.
+- **Logical Ranking:** Sorted all categorical bar charts in descending order to establish a natural reading hierarchy.
+
+---
+
+## 🛠️ Tools & Technologies
+- **Business Intelligence:** Tableau Desktop / Tableau Public
+- **Data Source:** Student Onboarding Survey Data (`.csv` / `.xlsx`)
+- **Key Techniques:** Calculated Fields, Dual-Axis Charts, Data Cleansing, UI/UX Dashboard Layout Design
+
+---
+
+## 📂 Repository Structure
+├── data/                  # Sample or anonymized dataset
+├── screenshots/           # High-res dashboard visual previews
+└── README.md              # Project documentation
+
+
+---
