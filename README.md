@@ -40,9 +40,11 @@ Understanding user acquisition and onboarding performance is critical for growth
 ---
 
 ## 📂 Repository Structure
+```
 ├── data/                  # Sample or anonymized dataset
 ├── screenshots/           # High-res dashboard visual previews
 └── README.md              # Project documentation
+```
 
 
 ---
