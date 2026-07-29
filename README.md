@@ -2,9 +2,9 @@
 
 An executive-ready Tableau dashboard designed to analyze student acquisition channels, sign-up motivations, subject interests, and onboarding completion rates.
 
-![Dashboard Preview](path/to/your/dashboard-screenshot.png) <!-- Replace with your screenshot link or file path -->
+![Dashboard Preview](https://github.com/Mouni-kalamraju/Tableau-Dashboard-Student-Onboarding-Survey-Analysis/blob/main/screenshots/Dashboard.png) 
 
-🔗 **[View Live Interactive Dashboard on Tableau Public](YOUR_TABLEAU_PUBLIC_URL_HERE)**
+🔗 **[View Live Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/mounika.kalamraju/viz/OnboardingSurveyDataViz/Dashboard1#1)**
 
 ---
 
